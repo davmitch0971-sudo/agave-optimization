@@ -1,0 +1,1 @@
+Optimization: Caching builtins to reduce ibrl dispatch overhead in Agave-based validators.
